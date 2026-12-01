@@ -1,8 +1,8 @@
-# Generative AI & Large Language Models — Lab Notebooks
+# Generative AI & Large Language Models — Notebooks
 
-A set of four hands-on Jupyter notebooks that introduce the core building blocks of modern generative AI: text generation, prompt engineering, embeddings and semantic search, and Retrieval-Augmented Generation (RAG). Each notebook includes learning outcomes, runnable demos, student exercises and worked solutions.
+Four hands-on Jupyter notebooks that introduce the core building blocks of modern generative AI: text generation, prompt engineering, embeddings and semantic search, and Retrieval-Augmented Generation (RAG). Each notebook includes learning outcomes, runnable demos, student exercises and worked solutions.
 
-All labs use small, open Hugging Face models, so **no API key is required** and they run on a free Google Colab CPU/GPU runtime.
+All notebooks use small, open Hugging Face models, so **no API key is required** and they run on a free Google Colab CPU/GPU runtime.
 
 ## Contents
 
@@ -15,7 +15,7 @@ All labs use small, open Hugging Face models, so **no API key is required** and 
 
 ## Learning outcomes
 
-After completing the labs you will be able to:
+After completing the notebooks you will be able to:
 
 - Load a pretrained causal language model and tokenizer, and explain how text becomes token IDs.
 - Compare decoding strategies and tune generation parameters.
@@ -66,7 +66,7 @@ Work through the notebooks in numeric order. Each one builds on the previous:
 
 ## Notes and limitations
 
-- The models are intentionally small so the labs run quickly. Outputs can be repetitive, off-topic or factually wrong; that is part of what the labs demonstrate.
+- The models are intentionally small so they run quickly. Outputs can be repetitive, off-topic or factually wrong; that is part of what the notebooks demonstrate.
 - Sampling results vary between runs unless a seed is set (`set_seed`).
 - Prompting for JSON does **not** guarantee valid JSON — always validate.
 - Similarity scores are useful for ranking, but a high score does not guarantee relevance or correctness.
