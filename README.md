@@ -74,4 +74,4 @@ Work through the notebooks in numeric order. Each one builds on the previous:
 
 ## License
 
-Add a license of your choice (e.g. MIT) before publishing.
+This project is licensed under the [MIT License](LICENSE).
