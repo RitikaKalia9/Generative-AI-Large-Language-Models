@@ -1,4 +1,4 @@
-# Generative AI & Large Language Models — Notebooks
+# Generative AI & Large Language Models 
 
 Four hands-on Jupyter notebooks that introduce the core building blocks of modern generative AI: text generation, prompt engineering, embeddings and semantic search, and Retrieval-Augmented Generation (RAG). Each notebook includes learning outcomes, runnable demos, student exercises and worked solutions.
 
